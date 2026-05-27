@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "google-workspace": {
+      "command": "gws",
+      "args": ["mcp"],
+      "env": {
+        "GOOGLE_SERVICE_ACCOUNT_FILE": "${GOOGLE_SERVICE_ACCOUNT_FILE}"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "."
+      ]
+    },
+    "shell": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-commands"]
+    },
+    "secondbrain": {
+      "url": "https://davenport-mcp-production.up.railway.app/"
+    }
+  }
+}
